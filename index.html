@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sean Paul G. Policarpio | Back-End Developer Portfolio</title>
+  <style>
+    :root {
+      --primary: #7B1113; /* PUP Maroon */
+      --accent: #D4AF37;  /* Gold */
+      --bg: #f8f9fa;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), #4e090a);
+      color: #fff;
+      padding: 4rem 1.5rem 3rem;
+      text-align: center;
+      border-bottom: 4px solid var(--accent);
+    }
+    header h1 { font-size: 2.2rem; margin-bottom: 0.4rem; }
+    header .role { font-size: 1.1rem; color: var(--accent); font-weight: 600; margin-bottom: 0.8rem; }
+    header p { max-width: 650px; margin: 0 auto 1.5rem; color: #f3f4f6; }
+    .btn-group { display: flex; justify-content: center; gap: 0.8rem; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 0.65rem 1.3rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); opacity: 0.92; }
+    .btn-gold { background: var(--accent); color: #111827; }
+    .btn-outline { border: 1.5px solid #fff; color: #fff; }
+    main { max-width: 960px; margin: 2rem auto; padding: 0 1.25rem; }
+    section { margin-bottom: 2.5rem; }
+    h2 {
+      font-size: 1.4rem;
+      color: var(--primary);
+      border-bottom: 2px solid var(--accent);
+      display: inline-block;
+      padding-bottom: 0.25rem;
+      margin-bottom: 1.2rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.4rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .tag {
+      display: inline-block;
+      background: #f3f4f6;
+      color: #374151;
+      border: 1px solid #d1d5db;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      margin: 0.2rem 0.2rem 0 0;
+    }
+    .project-meta { font-size: 0.88rem; color: var(--muted); margin-bottom: 0.6rem; }
+    ul { padding-left: 1.2rem; margin-top: 0.5rem; }
+    li { margin-bottom: 0.35rem; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sean Paul G. Policarpio</h1>
+    <div class="role">Back-End Developer • Database Administrator • QA Tester</div>
+    <p>
+      Fourth-year BSIT student at Polytechnic University of the Philippines – Santa Maria Campus.
+      Focused on building reliable APIs, secure relational databases, and thoroughly tested web & mobile systems.
+    </p>
+    <div class="btn-group">
+      <a href="mailto:seanpolicarpio15@gmail.com" class="btn btn-gold">Email Me</a>
+      <a href="https://github.com/Seantidowt" target="_blank" class="btn btn-outline">GitHub</a>
+      <a href="www.linkedin.com/in/sean-paul-policarpio-068517329" target="_blank" class="btn btn-outline">LinkedIn</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="grid">
+        <div class="card">
+          <strong>Languages</strong><br />
+          <span class="tag">JavaScript</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">PHP</span>
+          <span class="tag">SQL</span>
+          <span class="tag">Python</span>
+          <span class="tag">HTML / CSS</span>
+          <span class="tag">C# / VB.NET</span>
+        </div>
+        <div class="card">
+          <strong>Frameworks & Libraries</strong><br />
+          <span class="tag">Node.js</span>
+          <span class="tag">Express.js</span>
+          <span class="tag">React.js</span>
+          <span class="tag">React Native (Expo)</span>
+          <span class="tag">Capacitor</span>
+        </div>
+        <div class="card">
+          <strong>Databases & Tools</strong><br />
+          <span class="tag">PostgreSQL (Supabase + RLS)</span>
+          <span class="tag">MongoDB Atlas</span>
+          <span class="tag">MySQL (XAMPP)</span>
+          <span class="tag">Thunder Client</span>
+          <span class="tag">Git / GitHub</span>
+          <span class="tag">ClickUp</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+
+      <div class="card">
+        <h3>AquaSync: QR-Based Gallon Inventory Tracking & Delivery Forecasting System</h3>
+        <div class="project-meta">Capstone Project (2026) • Role: Back-End Developer, DBA & Lead Tester</div>
+        <p>A full-stack tracking and Random Forest delivery forecasting system piloted for a local water refilling station in Santa Maria, Bulacan.</p>
+        <ul>
+          <li>Designed the ERD and SQL relational schema on Supabase (PostgreSQL) with Row Level Security (RLS) policies and Auth linking.</li>
+          <li>Implemented Semaphore SMS API integration and backend logic for offline QR caching and end-of-day sync reconciliation.</li>
+          <li>Executed staging QA verification tests and ISO/IEC 25010:2023 software quality evaluation preparations.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>PUP Lost and Found Hub</h3>
+        <div class="project-meta">Academic Project (2026) • Role: Project Manager & Developer</div>
+        <p>A hybrid web and mobile item tracking system built to streamline reporting and recovery of lost items on campus.</p>
+        <ul>
+          <li>Led team development across front-end, back-end, and QA workflows using HTML, CSS, JavaScript, PHP/Node.js, and MySQL/PostgreSQL.</li>
+          <li>Packaged as an Android APK using Capacitor and integrated the Aho-Corasick search algorithm for fast item matching.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <h2>Trainings & Certifications</h2>
+      <div class="card">
+        <ul>
+          <li><strong>MongoDB Node.js Developer Path</strong> — SmartBridge (August 2026)</li>
+          <li><strong>Introduction to Cybersecurity</strong> — Cisco Networking Academy (April 2026)</li>
+          <li><strong>Stay-at-Home Scholar: Writing Publishable Articles</strong> — PUP Santa Maria Campus (March 2026)</li>
+          <li><strong>AI Training with Certification</strong> — GoTeam (February 2026)</li>
+          <li><strong>Graphic Design Training with Adobe Photoshop</strong> — PUP Santa Maria Campus (November 2025)</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Sean Paul G. Policarpio • Santa Maria, Bulacan • (+63) 967 293 6610
+  </footer>
+
+</body>
+</html>
